@@ -1,0 +1,14 @@
+# AI START
+__pycache__/
+*.py[cod]
+node_modules/
+mobile/android/.gradle/
+mobile/android/**/build/
+mobile/android/local.properties
+*.apk
+
+data/
+refs/
+
+*.log
+# AI END

@@ -1,0 +1,85 @@
+<!-- AI START -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>学习计划</title>
+  <!-- AI START -->
+  <link rel="stylesheet" href="/app.css?v=2">
+  <!-- AI END -->
+</head>
+<body>
+  <main id="login" class="login">
+    <form id="login-form" class="card login-card">
+      <p class="eyebrow">dreamwhipper</p>
+      <h1>学习计划</h1>
+      <p class="muted">安排任务，查看完成进度。口令写在这台电脑的 data/password.txt。</p>
+      <label>口令<input id="password" type="password" autocomplete="current-password" required></label>
+      <p id="login-error" class="error" hidden></p>
+      <button type="submit">进入</button>
+    </form>
+  </main>
+
+  <div id="app" class="app" hidden>
+    <header class="top">
+      <div>
+        <p class="eyebrow">学习计划</p>
+        <h1 id="plan-title">计划</h1>
+        <p id="plan-summary" class="muted"></p>
+      </div>
+      <div class="top-actions">
+        <button id="new-plan" type="button" class="ghost">新建计划</button>
+        <button id="logout" type="button" class="ghost">退出</button>
+      </div>
+    </header>
+
+    <section class="stats" id="stats"></section>
+
+    <div class="layout">
+      <section class="card list-card">
+        <div class="list-head">
+          <div class="filters" id="filters">
+            <button type="button" data-filter="all" class="chip on">全部</button>
+            <button type="button" data-filter="open" class="chip">未完成</button>
+            <button type="button" data-filter="overdue" class="chip">已过计划</button>
+            <button type="button" data-filter="done" class="chip">已完成</button>
+          </div>
+          <button id="new-task" type="button">新建任务</button>
+        </div>
+        <div id="task-list" class="task-list"></div>
+      </section>
+
+      <section class="card editor" id="editor" hidden>
+        <h2 id="editor-title">任务</h2>
+        <form id="task-form">
+          <label>名称<input id="name" required></label>
+          <label>描述<textarea id="description" rows="4"></textarea></label>
+          <label>通过要求<textarea id="pass-requirement" rows="3"></textarea></label>
+          <div class="dates">
+            <label>计划开始<input id="planned-start" type="date"></label>
+            <label>计划结束<input id="planned-end" type="date"></label>
+          </div>
+          <p id="completed-line" class="muted"></p>
+          <label>进度备注<textarea id="note" rows="3" placeholder="例如：第8—12题未完成，延期补做"></textarea></label>
+          <p id="form-error" class="error" hidden></p>
+          <div class="form-actions">
+            <button type="submit">保存</button>
+            <button id="toggle-done" type="button" class="ghost">标记完成</button>
+            <button id="delete-task" type="button" class="danger">删除</button>
+          </div>
+        </form>
+        <div id="files" class="files"></div>
+        <form id="upload-form">
+          <label>附件<input id="file" type="file" multiple></label>
+          <button type="submit" class="ghost">上传</button>
+        </form>
+      </section>
+    </div>
+  </div>
+  <!-- AI START -->
+  <script src="/app.js?v=2"></script>
+  <!-- AI END -->
+</body>
+</html>
+<!-- AI END -->

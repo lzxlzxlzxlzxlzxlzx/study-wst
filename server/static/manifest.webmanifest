@@ -1,0 +1,8 @@
+{
+  "name": "学习打卡",
+  "short_name": "学习打卡",
+  "start_url": "/m",
+  "display": "standalone",
+  "background_color": "#efe7dc",
+  "theme_color": "#17352c"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "study-android",
+  "private": true,
+  "version": "0.1.0",
+  "description": "学习打卡安卓客户端，打开电脑上的学习计划",
+  "scripts": {
+    "cap:sync": "cap sync android",
+    "cap:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.2",
+    "@capacitor/core": "^7.4.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.2"
+  }
+}

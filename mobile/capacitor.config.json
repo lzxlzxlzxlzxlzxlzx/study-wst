@@ -1,0 +1,11 @@
+{
+  "appId": "com.dreamwhipper.study",
+  "appName": "学习打卡",
+  "webDir": "www",
+  "server": {
+    "url": "https://study.dreamwhipper.com/m",
+    "androidScheme": "https",
+    "cleartext": false,
+    "allowNavigation": ["study.dreamwhipper.com"]
+  }
+}
